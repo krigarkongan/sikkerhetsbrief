@@ -1,4 +1,4 @@
-# sikkerhetsbrief
+# Sikkerhetsbrief
 
 En skill som lager en daglig brief på norsk bokmål om cybersikkerhet, AI, personvern, regelverk og store driftsavbrudd. Briefen bygger bare på åpne kilder: NSM, CISAs katalog over aktivt utnyttede sårbarheter (KEV), CERT-er, leverandørvarsler, NRK og andre norske og internasjonale medier.
 
@@ -48,3 +48,7 @@ Kildene og lenkereglene står i [`sikkerhetsbrief/scripts/kilder.json`](sikkerhe
 Skriptet sender ingen data om deg noe sted. Det leser bare offentlige feeds og identifiserer seg som `sikkerhetsbrief-skill/1.0`.
 
 Briefen lages automatisk. Sjekk kildene før du handler på den.
+
+## Lisens
+
+MIT. Se [LICENSE](LICENSE).
