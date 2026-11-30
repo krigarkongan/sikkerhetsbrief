@@ -1,0 +1,14 @@
+{
+  "name": "sikkerhetsbrief",
+  "displayName": "Sikkerhetsbrief",
+  "version": "1.0.0",
+  "description": "Daglig brief på norsk om cybersikkerhet, AI, personvern, regelverk og driftsavbrudd fra åpne kilder som NSM, CISA og NRK. Ingen API-nøkler.",
+  "author": {
+    "name": "krigarkongan",
+    "url": "https://github.com/krigarkongan"
+  },
+  "homepage": "https://github.com/krigarkongan/sikkerhetsbrief",
+  "repository": "https://github.com/krigarkongan/sikkerhetsbrief",
+  "license": "MIT",
+  "keywords": ["sikkerhet", "cybersikkerhet", "personvern", "nyheter", "norsk", "brief", "nsm", "cisa"]
+}

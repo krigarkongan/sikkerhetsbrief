@@ -17,6 +17,8 @@ Kjør henteskriptet. Det bruker bare Python-standardbiblioteket, trenger ingen n
 python3 <skill-mappen>/scripts/hent_kandidater.py > kandidater.txt
 ```
 
+`<skill-mappen>` er mappen denne filen ligger i. Den står som «Base directory» når skillen lastes.
+
 - Uten `--timer` henter skriptet de siste 30 timene, og 54 timer på mandager slik at lørdagen kommer med. Har brukeren nevnt en periode, oppgir du den med `--timer`. For en ukesoppsummering: `--timer 168`.
 - Skriptet skriver én JSON-linje per kandidat mellom to markører med en tilfeldig kode, og en oppsummering av feeds som feilet til stderr. Feiler noen feeds, går du videre med resten og nevner det kort nederst i briefen.
 - Har du ikke Python eller nettilgang fra skall (for eksempel i en nettleserchat), bruk websøk og webhenting mot kildene i `scripts/kilder.json` i stedet, med de samme reglene. Si da i bunnteksten at briefen bygger på websøk.
