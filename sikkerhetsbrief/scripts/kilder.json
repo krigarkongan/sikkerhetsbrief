@@ -1,0 +1,578 @@
+{
+ "kilder": [
+  {
+   "navn": "NSM",
+   "domene": "nsm.no",
+   "land": "NO",
+   "tier": "primary",
+   "kategori": "cybersikkerhet",
+   "feeds": [
+    {
+     "url": "https://nsm.no/fagomrader/digital-sikkerhet/digital-hendelseshandtering/varsler-fra-nsm/rss/",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "Datatilsynet",
+   "domene": "datatilsynet.no",
+   "land": "NO",
+   "tier": "primary",
+   "kategori": "personvern"
+  },
+  {
+   "navn": "Digdir",
+   "domene": "digdir.no",
+   "land": "NO",
+   "tier": "primary",
+   "kategori": "regelverk"
+  },
+  {
+   "navn": "NorSIS",
+   "domene": "norsis.no",
+   "land": "NO",
+   "tier": "primary",
+   "kategori": "cybersikkerhet",
+   "feeds": [
+    {
+     "url": "https://norsis.no/feed/",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "Regjeringen",
+   "domene": "regjeringen.no",
+   "land": "NO",
+   "tier": "primary",
+   "kategori": "regelverk",
+   "bred": true,
+   "feeds": [
+    {
+     "url": "https://www.regjeringen.no/no/rss/Rss/2581966/?documentType=aktuelt/nyheter",
+     "type": "rss"
+    },
+    {
+     "url": "https://www.regjeringen.no/no/rss/Rss/2581966/?documentType=aktuelt/pressemeldinger",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "HelseCERT",
+   "domene": "nhn.no",
+   "land": "NO",
+   "tier": "primary",
+   "kategori": "cybersikkerhet"
+  },
+  {
+   "navn": "KommuneCERT",
+   "domene": "kommunecert.no",
+   "land": "NO",
+   "tier": "primary",
+   "kategori": "cybersikkerhet"
+  },
+  {
+   "navn": "NRK",
+   "domene": "nrk.no",
+   "land": "NO",
+   "tier": "media",
+   "kategori": "cybersikkerhet",
+   "bred": true,
+   "foretrukket": true,
+   "feeds": [
+    {
+     "url": "https://www.nrk.no/nyheter/siste.rss",
+     "type": "rss"
+    },
+    {
+     "url": "https://www.nrk.no/norge/toppsaker.rss",
+     "type": "rss"
+    },
+    {
+     "url": "https://www.nrk.no/teknologi/toppsaker.rss",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "E24",
+   "domene": "e24.no",
+   "land": "NO",
+   "tier": "media",
+   "kategori": "cybersikkerhet",
+   "bred": true,
+   "feeds": [
+    {
+     "url": "https://e24.no/rss2/",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "Digi.no",
+   "domene": "digi.no",
+   "land": "NO",
+   "tier": "media",
+   "kategori": "cybersikkerhet",
+   "bred": true,
+   "bare_tips": true
+  },
+  {
+   "navn": "Computerworld Norge",
+   "domene": "cw.no",
+   "land": "NO",
+   "tier": "media",
+   "kategori": "cybersikkerhet"
+  },
+  {
+   "navn": "DN / Dagens IT",
+   "domene": "dn.no",
+   "land": "NO",
+   "tier": "media",
+   "kategori": "cybersikkerhet",
+   "bred": true,
+   "ingen_fulltekst": true,
+   "feeds": [
+    {
+     "url": "https://services.dn.no/api/feed/rss/",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "TU",
+   "domene": "tu.no",
+   "land": "NO",
+   "tier": "media",
+   "kategori": "cybersikkerhet",
+   "bred": true,
+   "feeds": [
+    {
+     "url": "https://www.tu.no/rss",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "CISA",
+   "domene": "cisa.gov",
+   "land": "US",
+   "tier": "primary",
+   "kategori": "cybersikkerhet",
+   "feeds": [
+    {
+     "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+     "type": "kev"
+    },
+    {
+     "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "CERT-EU",
+   "domene": "cert.europa.eu",
+   "land": "EU",
+   "tier": "primary",
+   "kategori": "cybersikkerhet",
+   "feeds": [
+    {
+     "url": "https://cert.europa.eu/publications/security-advisories-rss",
+     "type": "rss"
+    },
+    {
+     "url": "https://cert.europa.eu/publications/threat-intelligence-rss",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "ENISA",
+   "domene": "enisa.europa.eu",
+   "land": "EU",
+   "tier": "primary",
+   "kategori": "regelverk"
+  },
+  {
+   "navn": "EDPB",
+   "domene": "edpb.europa.eu",
+   "land": "EU",
+   "tier": "primary",
+   "kategori": "personvern"
+  },
+  {
+   "navn": "NCSC UK",
+   "domene": "ncsc.gov.uk",
+   "land": "GB",
+   "tier": "primary",
+   "kategori": "cybersikkerhet",
+   "feeds": [
+    {
+     "url": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "BleepingComputer",
+   "domene": "bleepingcomputer.com",
+   "land": "US",
+   "tier": "media",
+   "kategori": "cybersikkerhet",
+   "feeds": [
+    {
+     "url": "https://www.bleepingcomputer.com/feed/",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "The Record",
+   "domene": "therecord.media",
+   "land": "US",
+   "tier": "media",
+   "kategori": "cybersikkerhet",
+   "feeds": [
+    {
+     "url": "https://therecord.media/feed",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "Krebs on Security",
+   "domene": "krebsonsecurity.com",
+   "land": "US",
+   "tier": "media",
+   "kategori": "cybersikkerhet",
+   "feeds": [
+    {
+     "url": "https://krebsonsecurity.com/feed/",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "The Hacker News",
+   "domene": "thehackernews.com",
+   "land": "US",
+   "tier": "aggregator",
+   "kategori": "cybersikkerhet",
+   "feeds": [
+    {
+     "url": "https://feeds.feedburner.com/TheHackersNews",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "Dark Reading",
+   "domene": "darkreading.com",
+   "land": "US",
+   "tier": "media",
+   "kategori": "cybersikkerhet",
+   "feeds": [
+    {
+     "url": "https://www.darkreading.com/rss.xml",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "MIT Technology Review",
+   "domene": "technologyreview.com",
+   "land": "US",
+   "tier": "media",
+   "kategori": "ai",
+   "bred": true,
+   "feeds": [
+    {
+     "url": "https://www.technologyreview.com/feed/",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "The Verge",
+   "domene": "theverge.com",
+   "land": "US",
+   "tier": "media",
+   "kategori": "ai",
+   "bred": true,
+   "feeds": [
+    {
+     "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "Reuters",
+   "domene": "reuters.com",
+   "land": "GB",
+   "tier": "media",
+   "kategori": "cybersikkerhet",
+   "ingen_fulltekst": true
+  },
+  {
+   "navn": "IAPP",
+   "domene": "iapp.org",
+   "land": "US",
+   "tier": "media",
+   "kategori": "personvern"
+  },
+  {
+   "navn": "Microsoft Security",
+   "domene": "microsoft.com",
+   "land": "US",
+   "tier": "primary",
+   "kategori": "cybersikkerhet",
+   "feeds": [
+    {
+     "url": "https://www.microsoft.com/en-us/security/blog/feed/",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "Cisco PSIRT",
+   "domene": "cisco.com",
+   "land": "US",
+   "tier": "primary",
+   "kategori": "cybersikkerhet",
+   "feeds": [
+    {
+     "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "Fortinet PSIRT",
+   "domene": "fortiguard.com",
+   "land": "US",
+   "tier": "primary",
+   "kategori": "cybersikkerhet",
+   "feeds": [
+    {
+     "url": "https://filestore.fortinet.com/fortiguard/rss/ir.xml",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "Palo Alto Networks",
+   "domene": "paloaltonetworks.com",
+   "land": "US",
+   "tier": "primary",
+   "kategori": "cybersikkerhet",
+   "feeds": [
+    {
+     "url": "https://security.paloaltonetworks.com/rss.xml",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "Chrome Releases",
+   "domene": "chromereleases.googleblog.com",
+   "land": "US",
+   "tier": "primary",
+   "kategori": "cybersikkerhet",
+   "feeds": [
+    {
+     "url": "https://feeds.feedburner.com/GoogleChromeReleases",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "OpenAI",
+   "domene": "openai.com",
+   "land": "US",
+   "tier": "primary",
+   "kategori": "ai",
+   "feeds": [
+    {
+     "url": "https://openai.com/news/rss.xml",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "Google DeepMind",
+   "domene": "deepmind.google",
+   "land": "US",
+   "tier": "primary",
+   "kategori": "ai",
+   "feeds": [
+    {
+     "url": "https://deepmind.google/blog/rss.xml",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "Google Safety and Security",
+   "domene": "blog.google",
+   "land": "US",
+   "tier": "primary",
+   "kategori": "ai",
+   "feeds": [
+    {
+     "url": "https://blog.google/technology/safety-security/rss/",
+     "type": "rss"
+    }
+   ]
+  },
+  {
+   "navn": "Anthropic",
+   "domene": "anthropic.com",
+   "land": "US",
+   "tier": "primary",
+   "kategori": "ai"
+  }
+ ],
+ "ekstra_domener": [
+  "nvd.nist.gov",
+  "attack.mitre.org",
+  "fortinet.com"
+ ],
+ "relevans_ord_i_tekst": [
+  "sikkerhet",
+  "hack",
+  "dataangrep",
+  "datainnbrudd",
+  "cyber",
+  "løsepenge",
+  "utpressing",
+  "ransomware",
+  "phishing",
+  "nettfiske",
+  "svindel",
+  "bedrageri",
+  "identitetstyveri",
+  "id-tyveri",
+  "sårbarhet",
+  "nulldag",
+  "skadevare",
+  "malware",
+  "spyware",
+  "spionprogram",
+  "botnet",
+  "bakdør",
+  "trojaner",
+  "tjenestenekt",
+  "ddos",
+  "kompromitter",
+  "kapret",
+  "brannmur",
+  "tofaktor",
+  "passord",
+  "kryptering",
+  "deepfake",
+  "desinformasjon",
+  "påvirkningsoperasjon",
+  "personvern",
+  "personopplysning",
+  "gdpr",
+  "datatilsynet",
+  "lekkasje",
+  "lekket",
+  "på avveie",
+  "overvåk",
+  "ansiktsgjenkjenning",
+  "biometri",
+  "informasjonskapsler",
+  "kunstig intelligens",
+  "språkmodell",
+  "chatgpt",
+  "ki",
+  "ai",
+  "nis2",
+  "nsm",
+  "pst",
+  "etterretning",
+  "sabotasje",
+  "spionasje",
+  "suverenitet",
+  "nedetid",
+  "er nede",
+  "var nede",
+  "driftsstans",
+  "driftsforstyrrelse",
+  "driftsavbrudd",
+  "tekniske problemer",
+  "dataproblemer",
+  "it-problemer",
+  "datafeil",
+  "systemfeil",
+  "programvarefeil",
+  "programvareoppdatering",
+  "skytjeneste",
+  "nettskyen",
+  "mobilnett",
+  "nødnett",
+  "simkort",
+  "azure",
+  "microsoft",
+  "outlook",
+  "aws",
+  "cloudflare",
+  "bankid",
+  "altinn",
+  "vipps",
+  "nettbank",
+  "helsenorge",
+  "id-porten",
+  "digipost"
+ ],
+ "relevans_hele_ord": [
+  "angrep",
+  "vpn",
+  "breach",
+  "leak",
+  "exploit",
+  "zero-day",
+  "backdoor",
+  "outage",
+  "scam",
+  "fraud",
+  "privacy",
+  "surveillance",
+  "encryption",
+  "passkey"
+ ],
+ "blokkert": [
+  ".i2p",
+  ".onion",
+  "bit.ly",
+  "breachforums.hn",
+  "breachforums.st",
+  "buff.ly",
+  "controlc.com",
+  "cutt.ly",
+  "ddosecrets.com",
+  "ghostbin.com",
+  "goo.gl",
+  "is.gd",
+  "justpaste.it",
+  "lnkd.in",
+  "ow.ly",
+  "paste.ee",
+  "pastebin.com",
+  "privatebin.net",
+  "ransomlook.io",
+  "ransomware.live",
+  "ransomwatch.telemetry.ltd",
+  "rebrand.ly",
+  "rentry.co",
+  "shorturl.at",
+  "t.co",
+  "t.ly",
+  "tiny.cc",
+  "tinyurl.com"
+ ]
+}
