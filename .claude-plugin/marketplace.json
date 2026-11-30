@@ -1,0 +1,17 @@
+{
+  "name": "sikkerhetsbrief",
+  "description": "Markedsplass for Sikkerhetsbrief, en daglig norsk brief om cybersikkerhet, AI og personvern.",
+  "owner": {
+    "name": "krigarkongan",
+    "url": "https://github.com/krigarkongan"
+  },
+  "plugins": [
+    {
+      "name": "sikkerhetsbrief",
+      "source": "./",
+      "description": "Daglig brief på norsk om cybersikkerhet, AI, personvern, regelverk og driftsavbrudd fra åpne kilder. Ingen API-nøkler.",
+      "category": "productivity",
+      "tags": ["sikkerhet", "personvern", "nyheter", "norsk"]
+    }
+  ]
+}

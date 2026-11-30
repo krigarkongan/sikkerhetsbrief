@@ -13,10 +13,33 @@ Resultatet er en brief i Markdown med «Dagens viktigste», saker per tema, «Pa
 
 ## Installer
 
-Kopier mappen `sikkerhetsbrief/` til skill-mappen din:
+### Som plugin i Claude Code (anbefalt)
+
+Repoet er både en plugin og sin egen markedsplass. I Claude Code skriver du:
+
+```
+/plugin marketplace add krigarkongan/sikkerhetsbrief
+/plugin install sikkerhetsbrief@sikkerhetsbrief
+```
+
+Fra terminalen:
 
 ```bash
-cp -R sikkerhetsbrief ~/.claude/skills/
+claude plugin marketplace add krigarkongan/sikkerhetsbrief
+```
+
+```bash
+claude plugin install sikkerhetsbrief@sikkerhetsbrief
+```
+
+Oppdater senere med `claude plugin update sikkerhetsbrief@sikkerhetsbrief`.
+
+### Som vanlig skill
+
+Kopier mappen `skills/sikkerhetsbrief/` til skill-mappen din:
+
+```bash
+cp -R skills/sikkerhetsbrief ~/.claude/skills/
 ```
 
 Du kan også pakke mappen som en zip-fil og laste den opp som skill der du bruker den.
@@ -29,10 +52,12 @@ Be om briefen med vanlige ord, for eksempel:
 - «Hva har skjedd innen sikkerhet siden i går? Vi er en kommune som bruker Microsoft 365 og Fortinet.»
 - «Gi meg en ukesoppsummering om personvern.»
 
+Som plugin kan du også starte den direkte med `/sikkerhetsbrief:sikkerhetsbrief`.
+
 Henteskriptet kan også kjøres alene:
 
 ```bash
-python3 sikkerhetsbrief/scripts/hent_kandidater.py --timer 30
+python3 skills/sikkerhetsbrief/scripts/hent_kandidater.py --timer 30
 ```
 
 ## Krav
@@ -43,7 +68,7 @@ python3 sikkerhetsbrief/scripts/hent_kandidater.py --timer 30
 
 ## Kilder og personvern
 
-Kildene og lenkereglene står i [`sikkerhetsbrief/scripts/kilder.json`](sikkerhetsbrief/scripts/kilder.json). Skriptet lenker bare til domener på listen. Lekkasjesider, limesider og lenkeforkortere er alltid stengt ute.
+Kildene og lenkereglene står i [`skills/sikkerhetsbrief/scripts/kilder.json`](skills/sikkerhetsbrief/scripts/kilder.json). Skriptet lenker bare til domener på listen. Lekkasjesider, limesider og lenkeforkortere er alltid stengt ute.
 
 Skriptet sender ingen data om deg noe sted. Det leser bare offentlige feeds og identifiserer seg som `sikkerhetsbrief-skill/1.0`.
 
